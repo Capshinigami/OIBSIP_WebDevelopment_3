@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Weather Command</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cockpit-container">
+        <h1>Aviation Weather Command</h1>
+        
+        <div class="input-console">
+            <input type="number" id="tempInput" placeholder="Enter Temperature Reading..." required>
+            <select id="unitSelect">
+                <option value="celsius">Celsius (°C)</option>
+                <option value="fahrenheit">Fahrenheit (°F)</option>
+                <option value="kelvin">Kelvin (K)</option>
+            </select>
+            <button id="convertBtn">Engage</button>
+        </div>
+
+        <div class="results-hud">
+            <div class="result-box" id="celsiusBox">
+                <h3>Celsius</h3>
+                <p class="temp-value" id="celsiusValue">-- °C</p>
+            </div>
+            <div class="result-box" id="fahrenheitBox">
+                <h3>Fahrenheit</h3>
+                <p class="temp-value" id="fahrenheitValue">-- °F</p>
+            </div>
+            <div class="result-box" id="kelvinBox">
+                <h3>Kelvin</h3>
+                <p class="temp-value" id="kelvinValue">-- K</p>
+            </div>
+        </div>
+
+        <div class="intel-display">
+            <h2>Flight Intel:</h2>
+            <p id="factText">Enter a temperature to receive relevant aviation data.</p>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
